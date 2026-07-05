@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Dayana ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff4d6d,#ff8fab,#c77dff);
+background-size:300% 300%;
+animation:fondo 10s infinite alternate;
+}
+
+@keyframes fondo{
+0%{background-position:left;}
+100%{background-position:right;}
+}
+
+.card{
+width:90%;
+max-width:650px;
+padding:35px;
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(12px);
+border-radius:25px;
+text-align:center;
+color:white;
+box-shadow:0 0 25px rgba(0,0,0
